@@ -1,0 +1,43 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.nupkg
+*.snupkg
+project.lock.json
+*.nuget.props
+*.nuget.targets
+
+## Build
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## VS / Rider
+.vs/
+.idea/
+*.sln.docstates
+*.csproj.user
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Test
+TestResults/
+coverage/
+
+## Claude
+.claude/
